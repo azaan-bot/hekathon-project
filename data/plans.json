@@ -1,0 +1,166 @@
+[
+  {
+    "_id": "51d13082-445a-42b9-9df9-f4356ea607fd",
+    "user": "e716b55d-8ada-40c5-929e-5f6254041e0d",
+    "isAIGenerated": true,
+    "isFlagged": false,
+    "createdAt": "2026-08-08T21:18:38.713Z",
+    "updatedAt": "2026-08-08T21:18:38.713Z",
+    "goal": "weight_loss",
+    "diet": {
+      "dailyCalories": 1800,
+      "macros": {
+        "protein": 140,
+        "carbs": 160,
+        "fats": 55
+      },
+      "meals": [
+        {
+          "name": "Oatmeal with Banana & Peanut Butter",
+          "calories": 360,
+          "protein": 18,
+          "carbs": 65,
+          "fats": 14,
+          "time": "Breakfast"
+        },
+        {
+          "name": "Grilled Chicken + Brown Rice + Veggies",
+          "calories": 540,
+          "protein": 45,
+          "carbs": 50,
+          "fats": 12,
+          "time": "Lunch"
+        },
+        {
+          "name": "Greek Yogurt + Berries + Almonds",
+          "calories": 270,
+          "protein": 25,
+          "carbs": 30,
+          "fats": 12,
+          "time": "Snack"
+        },
+        {
+          "name": "Salmon + Sweet Potato + Broccoli",
+          "calories": 630,
+          "protein": 42,
+          "carbs": 45,
+          "fats": 22,
+          "time": "Dinner"
+        }
+      ]
+    },
+    "workout": {
+      "split": "Push / Pull / Legs",
+      "days": [
+        {
+          "day": "Monday - Push",
+          "focus": "Chest, Shoulders, Triceps",
+          "exercises": [
+            {
+              "name": "Bench Press",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "90s"
+            },
+            {
+              "name": "Overhead Press",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "75s"
+            },
+            {
+              "name": "Incline Dumbbell Press",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "60s"
+            },
+            {
+              "name": "Lateral Raises",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "45s"
+            },
+            {
+              "name": "Tricep Pushdowns",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "45s"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday - Pull",
+          "focus": "Back, Biceps",
+          "exercises": [
+            {
+              "name": "Pull-Ups / Lat Pulldown",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "90s"
+            },
+            {
+              "name": "Barbell Rows",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "90s"
+            },
+            {
+              "name": "Seated Cable Rows",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "60s"
+            },
+            {
+              "name": "Face Pulls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "45s"
+            },
+            {
+              "name": "Barbell Curls",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "45s"
+            }
+          ]
+        },
+        {
+          "day": "Friday - Legs",
+          "focus": "Quads, Hamstrings, Glutes",
+          "exercises": [
+            {
+              "name": "Squats",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "120s"
+            },
+            {
+              "name": "Romanian Deadlifts",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "90s"
+            },
+            {
+              "name": "Leg Press",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "75s"
+            },
+            {
+              "name": "Leg Curls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "60s"
+            },
+            {
+              "name": "Calf Raises",
+              "sets": 4,
+              "reps": "15-20",
+              "rest": "45s"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

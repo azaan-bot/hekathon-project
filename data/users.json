@@ -1,0 +1,44 @@
+[
+  {
+    "_id": "admin-001",
+    "name": "Admin",
+    "email": "adminfitness@gmail.com",
+    "password": "$2a$10$fRq52kJE4TaLNLl0cK6uqOplcmWwAEue0QVCF8Ve1VoY8xe1vXGgy",
+    "role": "admin",
+    "goal": null,
+    "fitnessScore": 90,
+    "hasCompletedOnboarding": true,
+    "bodyImages": {},
+    "bodyAnalysis": null,
+    "isActive": true,
+    "lastLogin": null,
+    "streak": 0,
+    "supabaseId": null,
+    "createdAt": "2026-08-08T20:05:18.769Z"
+  },
+  {
+    "_id": "e716b55d-8ada-40c5-929e-5f6254041e0d",
+    "role": "user",
+    "fitnessScore": 70,
+    "hasCompletedOnboarding": true,
+    "bodyImages": {
+      "front": "uploads\\front-1786223907627-846927803.png",
+      "back": "uploads\\back-1786223907648-202592626.png",
+      "left": "uploads\\left-1786223907680-142085291.png",
+      "right": "uploads\\right-1786223907688-133296992.png"
+    },
+    "bodyAnalysis": {
+      "estimatedBMI": 25.2,
+      "postureNotes": "Body photos received. AI plan generated based on your goal."
+    },
+    "isActive": true,
+    "lastLogin": "2026-08-08T21:12:06.853Z",
+    "streak": 0,
+    "supabaseId": "18abb73f-236f-4af4-b57d-d54f4ad4531d",
+    "createdAt": "2026-08-08T21:10:15.597Z",
+    "name": "abdulhadi",
+    "email": "abdulhadifurqan13@gmail.com",
+    "password": "$2a$10$/yQh7NYgqCyplBpxEEyW7.uMphMf9Y8trJG/93mypwX9Yb44tedKC",
+    "goal": "weight_loss"
+  }
+]
